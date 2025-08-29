@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>新しい働き方、見つかる。新規登録で7日間現金チャレンジ！</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Noto Sans JP', sans-serif; background-color: #FFFBF5; color: #4A4A4A; }
+    .floating-line {
+      position: fixed;
+      right: 2vw;
+      bottom: 2vw;
+      z-index: 50;
+      box-shadow: 0 4px 24px rgba(6,199,85,0.18);
+      animation: floatIn 0.8s;
+    }
+    @keyframes floatIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .invite-highlight {
+      background: linear-gradient(90deg, #FF9800 0%, #FFD54F 100%);
+      color: #fff;
+      font-size: 2.2rem;
+      font-weight: 900;
+      letter-spacing: 0.2em;
+      border-radius: 1.5rem;
+      box-shadow: 0 2px 16px rgba(255,152,0,0.18);
+      padding: 1.2rem 2.5rem;
+      margin: 2rem auto 2rem auto;
+      display: block;
+      text-align: center;
+      position: relative;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%,100% { box-shadow: 0 0 0 0 rgba(255,152,0,0.5); }
+      50% { box-shadow: 0 0 0 12px rgba(255,152,0,0); }
+    }
+    .copy-btn-vivid {
+      background-color: #FF9800;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 1rem;
+      padding: 0.7rem 2rem;
+      margin-left: 1rem;
+      font-size: 1.2rem;
+      box-shadow: 0 2px 8px rgba(255,152,0,0.18);
+      transition: background 0.2s;
+    }
+    .copy-btn-vivid:active { background-color: #E68900; }
+  </style>
+</head>
+<body>
+  <main class="w-full">
+    <section class="hero-gradient pt-12 pb-10 md:pt-20 md:pb-16">
+      <div class="container mx-auto px-6 lg:px-12 text-center">
+        <span class="inline-block bg-yellow-400 text-yellow-900 text-sm md:text-base font-bold px-4 py-1 rounded-full mb-4">🎉 新規ユーザー限定キャンペーン</span>
+        <h1 class="text-4xl md:text-6xl font-black text-gray-800 leading-tight mb-6">
+          スキマ時間がお金に変わる。<br>7日間<span class="text-orange-500">現金GET</span>チャレンジ！
+        </h1>
+        <p class="text-lg md:text-xl text-gray-600 mb-6">
+          アプリをダウンロードして登録するだけ！毎日ログインで、あなたの頑張りが現金報酬に。新しい働き方を、今日から始めよう。
+        </p>
+        <!-- 注册邀请码高亮区块 -->
+        <div class="flex flex-col items-center justify-center mb-6">
+          <span class="invite-highlight" id="inviteCodeVivid">75937</span>
+          <button onclick="copyCodeVivid()" class="copy-btn-vivid">コードをコピー</button>
+          <div id="copy-feedback-vivid" class="mt-2 text-green-600 font-bold opacity-0 transition-opacity duration-300">コードがコピーされました！</div>
+        </div>
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-8">
+          <a href="https://apps.apple.com/cn/app/ixjp/id6751526856" target="_blank" class="btn-apple w-full sm:w-auto flex items-center justify-center gap-3 py-3 px-8 rounded-lg font-bold shadow-lg text-lg">
+            <span>App Storeからダウンロード</span>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.atooldsgt.augsfrbyeswzytwo" target="_blank" class="btn-android w-full sm:w-auto flex items-center justify-center gap-3 py-3 px-8 rounded-lg font-bold shadow-lg text-lg">
+            <span>Google Playで手に入れる</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- 三步注册流程 -->
+    <section class="py-12 md:py-20 bg-white">
+      <div class="container mx-auto px-6 lg:px-12">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">たった3ステップで始めよう！</h2>
+          <p class="text-gray-600 text-base md:text-lg">誰でも簡単スタート。あなたの「働きたい」を全力でサポートします。</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 md:gap-12 text-center">
+          <div class="bg-orange-50 p-8 rounded-xl shadow-md border border-orange-200">
+            <div class="text-5xl mb-4">1️⃣</div>
+            <h3 class="text-xl font-bold mb-2">アプリをダウンロード</h3>
+            <p class="text-gray-600">上のボタンから、お使いのスマートフォンにアプリをインストール。</p>
+          </div>
+          <div class="bg-orange-50 p-8 rounded-xl shadow-md border border-orange-200">
+            <div class="text-5xl mb-4">2️⃣</div>
+            <h3 class="text-xl font-bold mb-2">招待コードで登録</h3>
+            <p class="text-gray-600">画面上部の招待コードを使って、プロフィールを簡単登録。</p>
+          </div>
+          <div class="bg-orange-50 p-8 rounded-xl shadow-md border border-orange-200">
+            <div class="text-5xl mb-4">3️⃣</div>
+            <h3 class="text-xl font-bold mb-2">毎日サインイン！</h3>
+            <p class="text-gray-600">7日間連続でアプリを開くだけで、毎日現金報酬をゲット！</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 功能亮点 -->
+    <section class="py-12 md:py-20 bg-orange-50">
+      <div class="container mx-auto px-6 lg:px-12">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">あなたの「欲しい」が全てここに</h2>
+          <p class="text-gray-600 text-lg md:text-xl">ただの兼職アプリではありません。あなたのライフスタイルを豊かにする機能が満載です。</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="bg-white p-8 rounded-xl border shadow-sm flex flex-col items-center">
+            <div class="text-4xl mb-4">💰</div>
+            <h3 class="text-xl font-bold mb-2">即日払い・週払い多数</h3>
+            <p class="text-gray-600">急な出費にも対応！働いた分がすぐにお給料になる案件が豊富です。</p>
+          </div>
+          <div class="bg-white p-8 rounded-xl border shadow-sm flex flex-col items-center">
+            <div class="text-4xl mb-4">🗺️</div>
+            <h3 class="text-xl font-bold mb-2">地図から探せる</h3>
+            <p class="text-gray-600">ご近所で働きたい方にぴったり。通勤時間を節約して、時間を有効活用。</p>
+          </div>
+          <div class="bg-white p-8 rounded-xl border shadow-sm flex flex-col items-center">
+            <div class="text-4xl mb-4">✨</div>
+            <h3 class="text-xl font-bold mb-2">未経験者大歓迎</h3>
+            <p class="text-gray-600">初めての方でも安心。簡単な作業から始められるお仕事がたくさんあります。</p>
+          </div>
+          <div class="bg-white p-8 rounded-xl border shadow-sm flex flex-col items-center">
+            <div class="text-4xl mb-4">📱</div>
+            <h3 class="text-xl font-bold mb-2">面接なし・履歴書不要</h3>
+            <p class="text-gray-600">面倒な手続きは一切なし！アプリで応募したら、あとは働くだけ。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 用户评价 -->
+    <section class="py-12 md:py-20">
+      <div class="container mx-auto px-6 lg:px-12">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">ユーザー様の声</h2>
+          <p class="text-gray-600 text-base md:text-lg">実際にアプリを使っている方々から、喜びの声が届いています！</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-white p-8 rounded-lg shadow-md border flex flex-col">
+            <div class="flex items-center mb-4">
+              <span class="text-4xl mr-4">👩‍🎓</span>
+              <div>
+                <p class="font-bold">佐藤さん (21歳・学生)</p>
+                <div class="text-yellow-500">★★★★★</div>
+              </div>
+            </div>
+            <p class="text-gray-600">「講義の合間にサクッと稼げるのが最高です。7日間のボーナスも本当にもらえて、友達とのランチ代になりました！」</p>
+          </div>
+          <div class="bg-white p-8 rounded-lg shadow-md border flex flex-col">
+            <div class="flex items-center mb-4">
+              <span class="text-4xl mr-4">👨‍💼</span>
+              <div>
+                <p class="font-bold">鈴木さん (35歳・会社員)</p>
+                <div class="text-yellow-500">★★★★★</div>
+              </div>
+            </div>
+            <p class="text-gray-600">「副業を探していましたが、このアプリは案件が多くて選びやすい。週末だけ働いて、趣味のカメラの資金にしています。」</p>
+          </div>
+          <div class="bg-white p-8 rounded-lg shadow-md border flex flex-col">
+            <div class="flex items-center mb-4">
+              <span class="text-4xl mr-4">👩‍🍳</span>
+              <div>
+                <p class="font-bold">高橋さん (42歳・主婦)</p>
+                <div class="text-yellow-500">★★★★★</div>
+              </div>
+            </div>
+            <p class="text-gray-600">「子供が学校に行っている時間だけ働ける仕事が見つかりました。操作も簡単で、私でもすぐに使えました。」</p>
+          </div>
+          <div class="bg-white p-8 rounded-lg shadow-md border flex flex-col">
+            <div class="flex items-center mb-4">
+              <span class="text-4xl mr-4">🧑‍🦳</span>
+              <div>
+                <p class="font-bold">田中さん (65歳・退職者)</p>
+                <div class="text-yellow-500">★★★★☆</div>
+              </div>
+            </div>
+            <p class="text-gray-600">「年金だけでは不安でしたが、空いた時間で無理なく収入を得られています。仲間もできて楽しいです。」</p>
+          </div>
+          <div class="bg-white p-8 rounded-lg shadow-md border flex flex-col">
+            <div class="flex items-center mb-4">
+              <span class="text-4xl mr-4">🧑‍🎤</span>
+              <div>
+                <p class="font-bold">山本さん (28歳・フリーランス)</p>
+                <div class="text-yellow-500">★★★★★</div>
+              </div>
+            </div>
+            <p class="text-gray-600">「案件の種類が豊富で、スケジュールに合わせて自由に働けるのが魅力です。報酬もすぐに受け取れます。」</p>
+          </div>
+          <div class="bg-white p-8 rounded-lg shadow-md border flex flex-col">
+            <div class="flex items-center mb-4">
+              <span class="text-4xl mr-4">👨‍👩‍👧‍👦</span>
+              <div>
+                <p class="font-bold">小林さん (50歳・パート)</p>
+                <div class="text-yellow-500">★★★★☆</div>
+              </div>
+            </div>
+            <p class="text-gray-600">「家事の合間にできる仕事が多く、家計の足しになっています。サポートも丁寧で安心です。」</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 底部版权和免责声明/隐私政策弹窗 -->
+    <footer class="bg-gray-800 text-white py-8 mt-8">
+      <div class="container mx-auto px-6 lg:px-12 text-center">
+        <div class="text-sm text-gray-400 mb-2">
+          <a href="#" class="hover:underline">運営会社</a>
+          <span class="mx-2">|</span>
+          <a href="#" id="privacy-link" class="hover:underline">プライバシーポリシー</a>
+          <span class="mx-2">|</span>
+          <a href="#" class="hover:underline">利用規約</a>
+        </div>
+        <p class="text-xs text-gray-500">&copy; 2025 あなたのアプリ名。保留所有権利。</p>
+        <p class="text-xs text-gray-400 mt-2">本サービスは情報提供のみを目的としており、投資・雇用・法律等の助言を行うものではありません。ご利用は自己責任でお願いいたします。</p>
+      </div>
+    </footer>
+    <!-- 隐私政策弹窗 -->
+    <div id="privacy-modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+      <div class="bg-white rounded-xl shadow-lg max-w-lg w-full p-8 relative">
+        <button onclick="closePrivacyModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-700 text-2xl">&times;</button>
+        <h3 class="text-lg font-bold mb-2">プライバシーポリシー</h3>
+        <p class="text-xs text-gray-500 mb-4">最終更新日: 2025年8月29日</p>
+        <ol class="list-decimal list-inside space-y-2 text-sm text-gray-700">
+          <li><strong>収集する情報:</strong> 検索した企業名や銘柄コード、利用状況データ、端末・ブラウザ情報等を取得する場合があります。</li>
+          <li><strong>情報の利用目的:</strong> サービスの提供・改善、利用傾向の分析、不正防止等に利用します。</li>
+          <li><strong>データ共有:</strong> 個人情報の販売は行いません。分析目的で匿名化・集計化したデータを第三者と共有する場合があります。</li>
+          <li><strong>Cookie等の利用:</strong> 利便性向上や利用状況分析のため、Cookie等の技術を使用します。</li>
+          <li><strong>データの安全管理:</strong> 適切な安全対策を講じますが、完全な安全は保証できません。</li>
+          <li><strong>第三者サービス:</strong> サービス内の外部リンク先は独自のプライバシーポリシーを有しています。</li>
+          <li><strong>未成年者のプライバシー:</strong> 本サービスは13歳未満を対象としていません。万一該当情報を取得した場合はご連絡ください。</li>
+        </ol>
+        <p class="text-xs text-gray-500 mt-4">お問い合わせ: support@example.com</p>
+        <p class="text-xs text-gray-500 mt-2">本ポリシーは概要です。詳細はアプリ内の正式なプライバシーポリシーをご確認ください。</p>
+      </div>
+    </div>
+    <script>
+      function copyCodeVivid() {
+        const codeElement = document.getElementById('inviteCodeVivid');
+        const feedbackElement = document.getElementById('copy-feedback-vivid');
+        navigator.clipboard.writeText(codeElement.innerText).then(() => {
+          feedbackElement.innerText = 'コードがコピーされました！';
+          feedbackElement.style.opacity = '1';
+          setTimeout(() => { feedbackElement.style.opacity = '0'; }, 2000);
+        }).catch(err => {
+          feedbackElement.innerText = 'コピーに失敗しました。手動でコピーしてください。';
+          feedbackElement.style.color = '#dc2626';
+          feedbackElement.style.opacity = '1';
+          setTimeout(() => {
+            feedbackElement.style.opacity = '0';
+            feedbackElement.style.color = '#16a34a';
+          }, 3000);
+        });
+      }
+      function openPrivacyModal() {
+        document.getElementById('privacy-modal').classList.remove('hidden');
+      }
+      function closePrivacyModal() {
+        document.getElementById('privacy-modal').classList.add('hidden');
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+        var privacyLink = document.getElementById('privacy-link');
+        if (privacyLink) {
+          privacyLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            openPrivacyModal();
+          });
+        }
+      });
+    </script>
+  </main>
+  <!-- 浮动LINE按钮（桌面悬浮，移动端底栏） -->
+  <div class="fixed bottom-0 left-0 w-full z-50 block md:hidden bg-white border-t border-gray-200">
+    <a href="https://lin.ee/VKvCIQE" target="_blank" class="w-full flex items-center justify-center py-3 font-bold text-green-600 text-lg">
+      <span>LINEで相談する (公式)</span>
+    </a>
+  </div>
+  <a href="https://lin.ee/VKvCIQE" target="_blank" class="floating-line btn-line flex items-center gap-2 py-3 px-6 rounded-full font-bold shadow-lg text-lg hidden md:flex">
+    <span>LINEで相談する (公式)</span>
+  </a>
+</body>
+</html>
